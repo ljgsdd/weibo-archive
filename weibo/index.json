@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4222,
+    "statuses_count": 4223,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -5868,6 +5868,18 @@
       "attitudes_count": 95
     },
     {
+      "id": "5370624147982135",
+      "bid": "RtDfUxuw7",
+      "created_at": "Sun Nov 29 16:14:01 +0800 2026",
+      "text_excerpt": "“大部分个股”原来是90%的个股反弹！<br />一周前的预判有没有好想时间再倒流？有些人总是在怀疑和犹豫中错过一次又一次，然后继续问那接下去呢？其实，接下去告诉你你还是怀疑这是命理注定的，因为你不相信有穿越者<span class=\"url-icon\"><img alt=\"[哈哈]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c5/201810_haha_mobile.png\" style",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 100,
+      "attitudes_count": 278
+    },
+    {
       "id": "5362958169541298",
       "bid": "RqpPqE27U",
       "created_at": "Sun Nov 08 12:32:09 +0800 2026",
@@ -10260,6 +10272,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-11-27 18:00:13 UTC+8 (SCF v3)",
-  "total_count": 854
+  "last_updated": "2026-11-29 08:30:20 UTC+8 (SCF v3)",
+  "total_count": 855
 }
