@@ -7560,6 +7560,18 @@
       "attitudes_count": 103
     },
     {
+      "id": "5370839081943663",
+      "bid": "RtIQA89Dp",
+      "created_at": "Mon Nov 30 06:28:05 +0800 2026",
+      "text_excerpt": "又梦见种水稻，脚丫子里全是蚂蝗，被吓醒<span class=\"url-icon\"><img alt=\"[裂开]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/6d/202011_liekai_mobile.png\" style=\"width:1em; height:1em;\" /></span><span class=\"url-icon\"><img alt=\"[裂开]\" src=\"https",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 14,
+      "attitudes_count": 29
+    },
+    {
       "id": "5368556126209623",
       "bid": "RsLsoq3pd",
       "created_at": "Mon Nov 23 23:16:26 +0800 2026",
@@ -10296,6 +10308,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-11-29 16:30:28 UTC+8 (SCF v3)",
-  "total_count": 857
+  "last_updated": "2026-11-29 22:30:10 UTC+8 (SCF v3)",
+  "total_count": 858
 }
