@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4223,
+    "statuses_count": 4224,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -5868,6 +5868,18 @@
       "attitudes_count": 95
     },
     {
+      "id": "5370632137347638",
+      "bid": "RtDsNuPsi",
+      "created_at": "Sun Nov 29 16:45:46 +0800 2026",
+      "text_excerpt": "12月份市场预判晚间发布（仅真爱粉可见）<span class=\"url-icon\"><img alt=\"[嘻嘻]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/8e/201810_xixi_mobile.png\" style=\"width:1em; height:1em;\" /></span> ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 489,
+      "attitudes_count": 678
+    },
+    {
       "id": "5370624147982135",
       "bid": "RtDfUxuw7",
       "created_at": "Sun Nov 29 16:14:01 +0800 2026",
@@ -10272,6 +10284,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-11-29 08:30:20 UTC+8 (SCF v3)",
-  "total_count": 855
+  "last_updated": "2026-11-29 09:30:09 UTC+8 (SCF v3)",
+  "total_count": 856
 }
