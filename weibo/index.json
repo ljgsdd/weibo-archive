@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4224,
+    "statuses_count": 4225,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -5868,6 +5868,18 @@
       "attitudes_count": 95
     },
     {
+      "id": "5370737986899529",
+      "bid": "RtGdwsWSJ",
+      "created_at": "Sun Nov 29 23:46:22 +0800 2026",
+      "text_excerpt": "上周五的反弹，促使周线由阴变阳，也验证了“下周反弹周、大部分个股反弹”的预判！只不过会议在一定程度上刺激了指数的涨幅。但这一切都是股市自有的规律，并不是所谓的政策底市场底。这次被一些大V在创业板2900点忽悠抄底的散户，亏损30%-50%比比皆是，估计在未来很长的一段时间里，都无法回本。12月，总体来看，维持下面微博最后段的预判，连续反弹不存在，更不可能会有9.18那次的“大胆买”，A股从来没有所谓9.24行情，那是本博9.18号中午12:50分发出的“今年不见”指令（对应上",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 194,
+      "attitudes_count": 347
+    },
+    {
       "id": "5370632137347638",
       "bid": "RtDsNuPsi",
       "created_at": "Sun Nov 29 16:45:46 +0800 2026",
@@ -10284,6 +10296,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-11-29 09:30:09 UTC+8 (SCF v3)",
-  "total_count": 856
+  "last_updated": "2026-11-29 16:30:28 UTC+8 (SCF v3)",
+  "total_count": 857
 }
