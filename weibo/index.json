@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4225,
+    "statuses_count": 4226,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -7560,6 +7560,18 @@
       "attitudes_count": 103
     },
     {
+      "id": "5370905677008908",
+      "bid": "RtKzZtpkU",
+      "created_at": "Mon Nov 30 10:52:43 +0800 2026",
+      "text_excerpt": "早读晚读，无所畏惧！//<a href='/n/菩提树下那道光'>@菩提树下那道光</a>:上周五的反弹，促使周线由阴变阳，也验证了“下周反弹周、大部分个股反弹”的预判！只不过会议在一定程度上刺激了指数的涨幅。但这一切都是股市自有的规律，并不是所谓的政策底市场底。这次被一些大V在创业板2900点忽悠抄底的散户，亏损30%-50%比比皆是，估计在未来很长的一段时间里，都无法回本。12月，总体来看，维持下面微博最后段的预判，连续反弹不存在，更不可能会有9.18那次的“大胆买”，A",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 69,
+      "attitudes_count": 210
+    },
+    {
       "id": "5370839081943663",
       "bid": "RtIQA89Dp",
       "created_at": "Mon Nov 30 06:28:05 +0800 2026",
@@ -10308,6 +10320,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-11-29 22:30:10 UTC+8 (SCF v3)",
-  "total_count": 858
+  "last_updated": "2026-11-30 03:00:14 UTC+8 (SCF v3)",
+  "total_count": 859
 }
