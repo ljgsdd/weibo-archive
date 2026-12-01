@@ -3336,6 +3336,18 @@
       "attitudes_count": 179
     },
     {
+      "id": "5371245904529514",
+      "bid": "RtTqKj0kG",
+      "created_at": "Tue Dec 01 09:24:39 +0800 2026",
+      "text_excerpt": "昨天评论区一些人又喊踏空，到其他地方喊去！昨天早盘指数都下跌的，你咋不敢买？等下午都拉上来了到这里喊叫了？每一天都给你机会！<br />最看不起某些人在别人亏钱时躲在角落暗自窃喜，在别人赚钱时跑出来骂街为啥不分享！ ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 106,
+      "attitudes_count": 331
+    },
+    {
       "id": "5335833538463862",
       "bid": "Rf2c1zvPU",
       "created_at": "Tue Aug 25 16:08:33 +0800 2026",
@@ -10344,6 +10356,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-11-30 04:00:21 UTC+8 (SCF v3)",
-  "total_count": 861
+  "last_updated": "2026-12-01 01:30:10 UTC+8 (SCF v3)",
+  "total_count": 862
 }
