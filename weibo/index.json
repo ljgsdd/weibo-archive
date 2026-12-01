@@ -3336,6 +3336,18 @@
       "attitudes_count": 179
     },
     {
+      "id": "5371307471407350",
+      "bid": "RtV235U7c",
+      "created_at": "Tue Dec 01 13:29:18 +0800 2026",
+      "text_excerpt": "微博前二天说过指数涨的跟个股一样，就怕跌的跟个股一样，这条微博不是随便说的。今天算是小的。创业板既然能涨10%也就跌5-8，会有一些股回到原点。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 23,
+      "attitudes_count": 117
+    },
+    {
       "id": "5371245904529514",
       "bid": "RtTqKj0kG",
       "created_at": "Tue Dec 01 09:24:39 +0800 2026",
@@ -10356,6 +10368,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-01 01:30:10 UTC+8 (SCF v3)",
-  "total_count": 862
+  "last_updated": "2026-12-01 05:30:11 UTC+8 (SCF v3)",
+  "total_count": 863
 }
