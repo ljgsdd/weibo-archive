@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4226,
+    "statuses_count": 4227,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,30 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5371593850881885",
+      "bid": "Ru2tX3HpX",
+      "created_at": "Wed Dec 02 08:27:16 +0800 2026",
+      "text_excerpt": "我每天都2点后睡7点起，早上发博的都是闲得蛋痛的//<a href='/n/其达丝'>@其达丝</a>:今天好早",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 37,
+      "attitudes_count": 93
+    },
+    {
+      "id": "5371587580922674",
+      "bid": "Ru2jQ3S1Q",
+      "created_at": "Wed Dec 02 08:02:21 +0800 2026",
+      "text_excerpt": "在他的国家，人们从来不称他为股神，最多称其excellent investors or Oracle of Omaha。股神一词，是中国人给他杜撰出来的。于是散户蜂拥而至，于是痴人异想天开。今天中国资本市场庞大的2.7亿散户，这个名字功不可没，媒体炒作功不可没。 ",
+      "is_retweet": false,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 82,
+      "attitudes_count": 364
     },
     {
       "id": "5336229346281618",
@@ -10368,6 +10392,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-01 05:30:11 UTC+8 (SCF v3)",
-  "total_count": 863
+  "last_updated": "2026-12-02 00:30:23 UTC+8 (SCF v3)",
+  "total_count": 865
 }
