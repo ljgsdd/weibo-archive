@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4227,
+    "statuses_count": 4228,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,18 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5371601258283101",
+      "bid": "Ru2FTyKOp",
+      "created_at": "Wed Dec 02 08:56:41 +0800 2026",
+      "text_excerpt": "你家爷爷3点还在电脑前？不吓死你？//<a href='/n/forBF'>@forBF</a>:老年人觉少吗，俊哥。（其实应该叫俊叔<span class=\"url-icon\"><img alt=\"[老师好]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/dd/2022_Teacher_mobile.png\" style=\"width:1em; height:1em;\" /></span>）",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 37,
+      "attitudes_count": 72
     },
     {
       "id": "5371593850881885",
@@ -10392,6 +10404,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-02 00:30:23 UTC+8 (SCF v3)",
-  "total_count": 865
+  "last_updated": "2026-12-02 01:00:18 UTC+8 (SCF v3)",
+  "total_count": 866
 }
