@@ -5328,6 +5328,18 @@
       "attitudes_count": 41
     },
     {
+      "id": "5372000482628165",
+      "bid": "Rud3Ob1HL",
+      "created_at": "Thu Dec 03 11:23:05 +0800 2026",
+      "text_excerpt": "国常委：加强输入性风险防范应对…… ",
+      "is_retweet": false,
+      "pics_count": 5,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 47,
+      "attitudes_count": 245
+    },
+    {
       "id": "5336585064154790",
       "bid": "RflKahqQK",
       "created_at": "Thu Aug 27 17:54:51 +0800 2026",
@@ -10428,6 +10440,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-02 08:30:13 UTC+8 (SCF v3)",
-  "total_count": 868
+  "last_updated": "2026-12-03 03:30:32 UTC+8 (SCF v3)",
+  "total_count": 869
 }
