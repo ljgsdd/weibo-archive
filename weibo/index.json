@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4229,
+    "statuses_count": 4228,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -10224,6 +10224,30 @@
       "attitudes_count": 0
     },
     {
+      "id": "5372408530994103",
+      "bid": "RunFX4aBV",
+      "created_at": "Fri Dec 04 14:24:31 +0800 2026",
+      "text_excerpt": "炒A股，只有两类人：一类是来亏钱的，另一类是来解套的。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 117,
+      "attitudes_count": 279
+    },
+    {
+      "id": "5372402517149124",
+      "bid": "RunwftZOs",
+      "created_at": "Fri Dec 04 14:00:37 +0800 2026",
+      "text_excerpt": "创业板指数下跌回撤，是意料之中的（说过涨10%就会跌3～5%）。目前股指期货连续4天空头加持，视口号于不顾，这就是现实的A股。下周是本月关键，拉不起来要放弃本月幻想，总的“年前无行情”“跨年逢春”的时间节点不变。往后的日子且看且珍惜，说股市之外的<span class=\"url-icon\"><img alt=\"[作揖]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/da/201810_zuoy",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 151,
+      "attitudes_count": 435
+    },
+    {
       "id": "5372377699451670",
       "bid": "RumSdDEOi",
       "created_at": "Fri Dec 04 12:21:59 +0800 2026",
@@ -10476,6 +10500,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-04 04:30:17 UTC+8 (SCF v3)",
-  "total_count": 872
+  "last_updated": "2026-12-04 06:30:26 UTC+8 (SCF v3)",
+  "total_count": 874
 }
