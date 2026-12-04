@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4227,
+    "statuses_count": 4229,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -10224,6 +10224,42 @@
       "attitudes_count": 0
     },
     {
+      "id": "5372377699451670",
+      "bid": "RumSdDEOi",
+      "created_at": "Fri Dec 04 12:21:59 +0800 2026",
+      "text_excerpt": "我不干这一行的//<a href='/n/单勤SQ'>@单勤SQ</a>:干你这一行真的不容易 你是看到中国散户太可怜了吧//<a href='/n/菩提树下那道光'>@菩提树下那道光</a>:别离黑子，那是你说得太轻巧！",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 42,
+      "attitudes_count": 109
+    },
+    {
+      "id": "5372377195087517",
+      "bid": "RumRplluJ",
+      "created_at": "Fri Dec 04 12:20:00 +0800 2026",
+      "text_excerpt": "别离黑子，那是你说得太轻巧！",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 3,
+      "comments_count": 51,
+      "attitudes_count": 139
+    },
+    {
+      "id": "5372375949904433",
+      "bid": "RumPoFyAV",
+      "created_at": "Fri Dec 04 12:15:03 +0800 2026",
+      "text_excerpt": "涨了有人骂，跌了有人骂，两个号都出现了黑子，出现黑子也正常，可黑子还有很多人给它点赞就不正常了！四天创业板跌了5%，如有些人所愿了吧指甲油也被喷，没法说了互不打扰。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 129,
+      "attitudes_count": 391
+    },
+    {
       "id": "5336853705396199",
       "bid": "RfsJsmDNt",
       "created_at": "Fri Aug 28 11:42:20 +0800 2026",
@@ -10440,6 +10476,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-03 03:30:32 UTC+8 (SCF v3)",
-  "total_count": 869
+  "last_updated": "2026-12-04 04:30:17 UTC+8 (SCF v3)",
+  "total_count": 872
 }
