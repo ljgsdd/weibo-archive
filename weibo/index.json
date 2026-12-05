@@ -7248,6 +7248,18 @@
       "attitudes_count": 193
     },
     {
+      "id": "5372750027820025",
+      "bid": "RuwyKwOlr",
+      "created_at": "Sat Dec 05 13:01:30 +0800 2026",
+      "text_excerpt": "天时不正 ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 121,
+      "attitudes_count": 267
+    },
+    {
       "id": "5337056793593758",
       "bid": "Rfy11f4TQ",
       "created_at": "Sat Aug 29 01:09:20 +0800 2026",
@@ -10500,6 +10512,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-04 06:30:26 UTC+8 (SCF v3)",
-  "total_count": 874
+  "last_updated": "2026-12-05 05:30:29 UTC+8 (SCF v3)",
+  "total_count": 875
 }
