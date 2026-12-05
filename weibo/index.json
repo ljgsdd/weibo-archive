@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4233,
+    "statuses_count": 4231,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -7248,6 +7248,18 @@
       "attitudes_count": 193
     },
     {
+      "id": "5372860543535235",
+      "bid": "Ruzr0ePFV",
+      "created_at": "Sat Dec 05 20:20:39 +0800 2026",
+      "text_excerpt": "四年前本博发过一篇文章，指出AI将是人类第四次工业革命。那时候社会上还没有AI之说，现在人人皆知了。<br />刚找出了4年前叫孩子在英伟达买的一批显卡，现在涨了四倍多，有些有钱还买不到<span class=\"url-icon\"><img alt=\"[裂开]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/6d/202011_liekai_mobile.png\" style=\"width:1e",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 199,
+      "attitudes_count": 449
+    },
+    {
       "id": "5372817581280122",
       "bid": "RuyjI5n18",
       "created_at": "Sat Dec 05 17:29:56 +0800 2026",
@@ -10572,6 +10584,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-05 09:30:43 UTC+8 (SCF v3)",
-  "total_count": 880
+  "last_updated": "2026-12-05 13:00:34 UTC+8 (SCF v3)",
+  "total_count": 881
 }
