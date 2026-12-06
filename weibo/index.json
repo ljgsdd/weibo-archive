@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4230,
+    "statuses_count": 4231,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -6360,6 +6360,18 @@
       "attitudes_count": 812
     },
     {
+      "id": "5373199709901496",
+      "bid": "RuIg2FxPy",
+      "created_at": "Sun Dec 06 18:48:23 +0800 2026",
+      "text_excerpt": "四天过完四季<br />今天：炎炎夏日<br />明天：春日暖阳<br />后天：秋高气爽<br />周三：数九寒冬<br />来浙江，记得拖上衣柜。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 71,
+      "attitudes_count": 218
+    },
+    {
       "id": "5373190350308622",
       "bid": "RuI0X1ihM",
       "created_at": "Sun Dec 06 18:11:11 +0800 2026",
@@ -10596,6 +10608,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-06 10:30:13 UTC+8 (SCF v3)",
-  "total_count": 882
+  "last_updated": "2026-12-06 11:00:17 UTC+8 (SCF v3)",
+  "total_count": 883
 }
