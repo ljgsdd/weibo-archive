@@ -3,7 +3,7 @@
     "id": 1002568141,
     "screen_name": "菩提树下那道光",
     "description": "",
-    "followers_count": "15万",
+    "followers_count": "15.1万",
     "follow_count": 1,
     "statuses_count": 4231,
     "verified": false,
@@ -8556,6 +8556,18 @@
       "attitudes_count": 471
     },
     {
+      "id": "5373297153018143",
+      "bid": "RuKNdcF9J",
+      "created_at": "Mon Dec 07 01:15:35 +0800 2026",
+      "text_excerpt": "股市、经济一地🐓毛！这几年不知有多少中产家庭因此返贫……哎！十月份的预判又会被猜中<span class=\"url-icon\"><img alt=\"[流汗]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/56/2025_liuhan_mobile.png\" style=\"width:1em; height:1em;\" /></span> ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 22,
+      "attitudes_count": 60
+    },
+    {
       "id": "5338027616373632",
       "bid": "RfXgRqK4w",
       "created_at": "Mon Aug 31 17:27:02 +0800 2026",
@@ -10608,6 +10620,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-06 11:00:17 UTC+8 (SCF v3)",
-  "total_count": 883
+  "last_updated": "2026-12-06 17:30:22 UTC+8 (SCF v3)",
+  "total_count": 884
 }
