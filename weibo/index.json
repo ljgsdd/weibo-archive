@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15万",
     "follow_count": 1,
-    "statuses_count": 4231,
+    "statuses_count": 4230,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -6360,6 +6360,18 @@
       "attitudes_count": 812
     },
     {
+      "id": "5373190350308622",
+      "bid": "RuI0X1ihM",
+      "created_at": "Sun Dec 06 18:11:11 +0800 2026",
+      "text_excerpt": "九月冰雹，十二月高温。<br />秋分不见桂花开，天时不正气索然。 ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 99,
+      "attitudes_count": 276
+    },
+    {
       "id": "5334890972973353",
       "bid": "ReDFLctvj",
       "created_at": "Sun Aug 23 01:43:08 +0800 2026",
@@ -10584,6 +10596,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-05 13:00:34 UTC+8 (SCF v3)",
-  "total_count": 881
+  "last_updated": "2026-12-06 10:30:13 UTC+8 (SCF v3)",
+  "total_count": 882
 }
