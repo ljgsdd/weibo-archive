@@ -8556,6 +8556,18 @@
       "attitudes_count": 471
     },
     {
+      "id": "5373480129531865",
+      "bid": "RuPykDZFL",
+      "created_at": "Mon Dec 07 13:22:40 +0800 2026",
+      "text_excerpt": "你说它要脸吗为啥经济股市都搞成这样？你说它不要脸吗它最怕老百姓说真话？ ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 112,
+      "attitudes_count": 408
+    },
+    {
       "id": "5373297153018143",
       "bid": "RuKNdcF9J",
       "created_at": "Mon Dec 07 01:15:35 +0800 2026",
@@ -10620,6 +10632,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-06 17:30:22 UTC+8 (SCF v3)",
-  "total_count": 884
+  "last_updated": "2026-12-07 05:30:21 UTC+8 (SCF v3)",
+  "total_count": 885
 }
