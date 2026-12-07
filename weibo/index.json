@@ -4,7 +4,7 @@
     "screen_name": "菩提树下那道光",
     "description": "",
     "followers_count": "15.1万",
-    "follow_count": 1,
+    "follow_count": 5,
     "statuses_count": 4231,
     "verified": false,
     "verified_reason": "",
@@ -8556,6 +8556,18 @@
       "attitudes_count": 471
     },
     {
+      "id": "5373515336515704",
+      "bid": "RuQt7rl20",
+      "created_at": "Mon Dec 07 15:42:33 +0800 2026",
+      "text_excerpt": "再来读两年多前的微博，有何感想？“挤出效应还会延续”！那年，四大行平均涨了50%，发博至今翻了一倍。其实，股市并不是不可以赚钱，只是跟对方向跟对人，只是这个牛鬼蛇神遍地泛滥的市场和网络，迎合了那些幻想股市暴富财富自由的灵魂，终究逃不脱倾家荡产的命运。",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 96,
+      "attitudes_count": 275
+    },
+    {
       "id": "5373480129531865",
       "bid": "RuPykDZFL",
       "created_at": "Mon Dec 07 13:22:40 +0800 2026",
@@ -10632,6 +10644,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-07 05:30:21 UTC+8 (SCF v3)",
-  "total_count": 885
+  "last_updated": "2026-12-07 08:00:17 UTC+8 (SCF v3)",
+  "total_count": 886
 }
