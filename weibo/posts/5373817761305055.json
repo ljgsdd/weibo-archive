@@ -1,0 +1,37 @@
+{
+  "id": "5373817761305055",
+  "mid": "5373817761305055",
+  "bid": "RuYkU5tvh",
+  "created_at": "Tue Dec 08 11:44:18 +0800 2026",
+  "text_html": "你不点赞不助威，这种梦你实现不了<span class=\"url-icon\"><img alt=\"[哈哈]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c5/201810_haha_mobile.png\" style=\"width:1em; height:1em;\" /></span>",
+  "text_raw": "你不点赞不助威，这种梦你实现不了[哈哈]",
+  "source": "",
+  "region_name": "发布于 浙江",
+  "reposts_count": 0,
+  "comments_count": 81,
+  "attitudes_count": 435,
+  "pic_ids": [],
+  "pics": [],
+  "local_pics": [],
+  "video_url": "",
+  "video_cover": "",
+  "is_long_text": false,
+  "is_retweet": true,
+  "retweeted": {
+    "id": "5373816117396259",
+    "mid": "5373816117396259",
+    "bid": "RuYifv26v",
+    "user_name": "菩提树下那道光",
+    "user_id": 1002568141,
+    "created_at": "Tue Dec 08 11:37:46 +0800 2026",
+    "text_html": "这周是关键，能不能拉起来？覆盖上周阴线？我希望我的指甲油是对的，目前大家要做的就是别乱动，剩下的就是助威和点赞，啥也别做！ ",
+    "is_long_text": false,
+    "pics": [
+      "https://wx3.sinaimg.cn/mw2000/3bc1f9cdgy1ijtb9tnze8j20wr0vd7bl.jpg"
+    ],
+    "local_pics": [
+      "weibo/images/3bc1f9cdgy1ijtb9tnze8j20wr0vd7bl.jpg"
+    ]
+  },
+  "url": "https://weibo.com/1002568141/RuYkU5tvh"
+}
