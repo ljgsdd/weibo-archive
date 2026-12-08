@@ -4,8 +4,8 @@
     "screen_name": "菩提树下那道光",
     "description": "",
     "followers_count": "15.1万",
-    "follow_count": 5,
-    "statuses_count": 4231,
+    "follow_count": 1,
+    "statuses_count": 4234,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -3394,6 +3394,42 @@
       "reposts_count": 0,
       "comments_count": 83,
       "attitudes_count": 179
+    },
+    {
+      "id": "5373813328188969",
+      "bid": "RuYdKymk9",
+      "created_at": "Tue Dec 08 11:26:41 +0800 2026",
+      "text_excerpt": "真的呀！以后就靠做梦了我<span class=\"url-icon\"><img alt=\"[允悲]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/65/201810_ybnew_mobile.png\" style=\"width:1em; height:1em;\" /></span> ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 69,
+      "attitudes_count": 159
+    },
+    {
+      "id": "5373811891110637",
+      "bid": "RuYbr4EVv",
+      "created_at": "Tue Dec 08 11:20:58 +0800 2026",
+      "text_excerpt": "昨夜梦见手里一个股今天涨停，打开一看，刚刚拉了20%板了……真是神了<span class=\"url-icon\"><img alt=\"[污]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/e6/201810_wu_mobile.png\" style=\"width:1em; height:1em;\" /></span><span class=\"url-icon\"><img alt=\"[污]\" s",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 140,
+      "attitudes_count": 320
+    },
+    {
+      "id": "5373808477213171",
+      "bid": "RuY5Vugtt",
+      "created_at": "Tue Dec 08 11:07:24 +0800 2026",
+      "text_excerpt": "一天下降20几度，总算像个样了。 ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 138,
+      "attitudes_count": 390
     },
     {
       "id": "5371307471407350",
@@ -10644,6 +10680,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-07 08:00:17 UTC+8 (SCF v3)",
-  "total_count": 886
+  "last_updated": "2026-12-08 03:30:30 UTC+8 (SCF v3)",
+  "total_count": 889
 }
