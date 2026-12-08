@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4234,
+    "statuses_count": 4235,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -3394,6 +3394,30 @@
       "reposts_count": 0,
       "comments_count": 83,
       "attitudes_count": 179
+    },
+    {
+      "id": "5373817761305055",
+      "bid": "RuYkU5tvh",
+      "created_at": "Tue Dec 08 11:44:18 +0800 2026",
+      "text_excerpt": "你不点赞不助威，这种梦你实现不了<span class=\"url-icon\"><img alt=\"[哈哈]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c5/201810_haha_mobile.png\" style=\"width:1em; height:1em;\" /></span>",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 81,
+      "attitudes_count": 435
+    },
+    {
+      "id": "5373816117396259",
+      "bid": "RuYifv26v",
+      "created_at": "Tue Dec 08 11:37:46 +0800 2026",
+      "text_excerpt": "这周是关键，能不能拉起来？覆盖上周阴线？我希望我的指甲油是对的，目前大家要做的就是别乱动，剩下的就是助威和点赞，啥也别做！ ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 158,
+      "attitudes_count": 626
     },
     {
       "id": "5373813328188969",
@@ -10680,6 +10704,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-08 03:30:30 UTC+8 (SCF v3)",
-  "total_count": 889
+  "last_updated": "2026-12-08 04:00:20 UTC+8 (SCF v3)",
+  "total_count": 891
 }
