@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4233,
+    "statuses_count": 4235,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -10464,6 +10464,42 @@
       "attitudes_count": 0
     },
     {
+      "id": "5374755026765249",
+      "bid": "RvmICsnWV",
+      "created_at": "Fri Dec 11 01:48:39 +0800 2026",
+      "text_excerpt": "去了秦岭之巅<span class=\"url-icon\"><img alt=\"[哈哈]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c5/201810_haha_mobile.png\" style=\"width:1em; height:1em;\" /></span> <a  href=\"https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx3.sinaimg.",
+      "is_retweet": true,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 15,
+      "attitudes_count": 28
+    },
+    {
+      "id": "5374753055180094",
+      "bid": "RvmFrlJzU",
+      "created_at": "Fri Dec 11 01:40:49 +0800 2026",
+      "text_excerpt": "刚发现，原来收获了四个涨停来感恩的<span class=\"url-icon\"><img alt=\"[哈哈]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c5/201810_haha_mobile.png\" style=\"width:1em; height:1em;\" /></span> ",
+      "is_retweet": false,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 21,
+      "attitudes_count": 51
+    },
+    {
+      "id": "5374751201036599",
+      "bid": "RvmCs4lFl",
+      "created_at": "Fri Dec 11 01:33:27 +0800 2026",
+      "text_excerpt": "人生海海，山山而川，不过尔尔。<br />困住你的，从来不是那座山，而是你心中的执念。你站在山顶，与蓝天共舞；蹲在山脚，与蝼蚁为伍。<br />卸下包袱，终有一天，你再回头，“轻舟”已过万重山！ ",
+      "is_retweet": false,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 31,
+      "attitudes_count": 78
+    },
+    {
       "id": "5372408530994103",
       "bid": "RunFX4aBV",
       "created_at": "Fri Dec 04 14:24:31 +0800 2026",
@@ -10740,6 +10776,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-10 06:30:29 UTC+8 (SCF v3)",
-  "total_count": 894
+  "last_updated": "2026-12-10 18:00:41 UTC+8 (SCF v3)",
+  "total_count": 897
 }
