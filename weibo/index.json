@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4235,
+    "statuses_count": 4234,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -5388,6 +5388,30 @@
       "attitudes_count": 41
     },
     {
+      "id": "5374543814462389",
+      "bid": "RvhdXiIS1",
+      "created_at": "Thu Dec 10 11:49:22 +0800 2026",
+      "text_excerpt": "前几天我问，谁告诉你美联储加息与A股有关？媒体还是大V们？被洗脑了？<br />以后待在这儿，慢慢康复、变聪明起来，否则很傻了自己也不知道。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 126,
+      "attitudes_count": 359
+    },
+    {
+      "id": "5374539121035802",
+      "bid": "Rvh6o4lsu",
+      "created_at": "Thu Dec 10 11:30:43 +0800 2026",
+      "text_excerpt": "任何人私信你，加你，以拉群的名字联系你，等等，全部都是本博的黑子，是骗子！骂它祖宗十七代 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 126,
+      "attitudes_count": 457
+    },
+    {
       "id": "5372000482628165",
       "bid": "Rud3Ob1HL",
       "created_at": "Thu Dec 03 11:23:05 +0800 2026",
@@ -10704,6 +10728,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-08 04:00:20 UTC+8 (SCF v3)",
-  "total_count": 891
+  "last_updated": "2026-12-10 04:00:18 UTC+8 (SCF v3)",
+  "total_count": 893
 }
