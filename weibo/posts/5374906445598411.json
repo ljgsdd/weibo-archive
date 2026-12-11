@@ -1,0 +1,37 @@
+{
+  "id": "5374906445598411",
+  "mid": "5374906445598411",
+  "bid": "RvqEQnuoX",
+  "created_at": "Fri Dec 11 11:50:20 +0800 2026",
+  "text_html": "前面微博说的还不够清楚吗？//<a href='/n/与光同行-未来可期'>@与光同行-未来可期</a>:俊哥，这个月先抑后扬还有吗🙏🙏🙏",
+  "text_raw": "前面微博说的还不够清楚吗？//@与光同行-未来可期:俊哥，这个月先抑后扬还有吗🙏🙏🙏",
+  "source": "",
+  "region_name": "发布于 浙江",
+  "reposts_count": 1,
+  "comments_count": 47,
+  "attitudes_count": 114,
+  "pic_ids": [],
+  "pics": [],
+  "local_pics": [],
+  "video_url": "",
+  "video_cover": "",
+  "is_long_text": false,
+  "is_retweet": true,
+  "retweeted": {
+    "id": "5374905394923964",
+    "mid": "5374905394923964",
+    "bid": "RvqD9kEWM",
+    "user_name": "菩提树下那道光",
+    "user_id": 1002568141,
+    "created_at": "Fri Dec 11 11:46:10 +0800 2026",
+    "text_html": "十月份的微博，那些大V几十万粉丝“一年内都无法回本只会越亏越多”正好到明年四季度。<br />这是一个漫长的筑底过程，任何会议、任何工具都没用。 ",
+    "is_long_text": false,
+    "pics": [
+      "https://wx1.sinaimg.cn/mw2000/3bc1f9cdgy1ijwsb5bz04j20wr11hdp9.jpg"
+    ],
+    "local_pics": [
+      "weibo/images/3bc1f9cdgy1ijwsb5bz04j20wr11hdp9.jpg"
+    ]
+  },
+  "url": "https://weibo.com/1002568141/RvqEQnuoX"
+}
