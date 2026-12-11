@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4237,
+    "statuses_count": 4236,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -10464,6 +10464,30 @@
       "attitudes_count": 0
     },
     {
+      "id": "5374906445598411",
+      "bid": "RvqEQnuoX",
+      "created_at": "Fri Dec 11 11:50:20 +0800 2026",
+      "text_excerpt": "前面微博说的还不够清楚吗？//<a href='/n/与光同行-未来可期'>@与光同行-未来可期</a>:俊哥，这个月先抑后扬还有吗🙏🙏🙏",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 47,
+      "attitudes_count": 114
+    },
+    {
+      "id": "5374905394923964",
+      "bid": "RvqD9kEWM",
+      "created_at": "Fri Dec 11 11:46:10 +0800 2026",
+      "text_excerpt": "十月份的微博，那些大V几十万粉丝“一年内都无法回本只会越亏越多”正好到明年四季度。<br />这是一个漫长的筑底过程，任何会议、任何工具都没用。 ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 68,
+      "attitudes_count": 222
+    },
+    {
       "id": "5374884402437026",
       "bid": "Rvq5iadYS",
       "created_at": "Fri Dec 11 10:22:45 +0800 2026",
@@ -10824,6 +10848,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-11 02:30:22 UTC+8 (SCF v3)",
-  "total_count": 901
+  "last_updated": "2026-12-11 04:00:17 UTC+8 (SCF v3)",
+  "total_count": 903
 }
