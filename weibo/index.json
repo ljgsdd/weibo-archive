@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4238,
+    "statuses_count": 4237,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -7368,6 +7368,18 @@
       "attitudes_count": 193
     },
     {
+      "id": "5375163988443692",
+      "bid": "RvxmezqAA",
+      "created_at": "Sat Dec 12 04:53:43 +0800 2026",
+      "text_excerpt": "美股今起改名A股<br />               ——Trump宣于2026.12.11， ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 19,
+      "attitudes_count": 20
+    },
+    {
       "id": "5372860543535235",
       "bid": "Ruzr0ePFV",
       "created_at": "Sat Dec 05 20:20:39 +0800 2026",
@@ -10896,6 +10908,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-11 07:00:27 UTC+8 (SCF v3)",
-  "total_count": 907
+  "last_updated": "2026-12-11 21:00:12 UTC+8 (SCF v3)",
+  "total_count": 908
 }
