@@ -10464,6 +10464,18 @@
       "attitudes_count": 0
     },
     {
+      "id": "5374917312250314",
+      "bid": "RvqWn9rpo",
+      "created_at": "Fri Dec 11 12:33:30 +0800 2026",
+      "text_excerpt": "时隔两年，11月3号再次提起，这天便是转折点！ ",
+      "is_retweet": false,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 93,
+      "attitudes_count": 394
+    },
+    {
       "id": "5374910764941592",
       "bid": "RvqLOkJx6",
       "created_at": "Fri Dec 11 12:07:29 +0800 2026",
@@ -10860,6 +10872,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-11 04:30:19 UTC+8 (SCF v3)",
-  "total_count": 904
+  "last_updated": "2026-12-11 05:30:31 UTC+8 (SCF v3)",
+  "total_count": 905
 }
