@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4237,
+    "statuses_count": 4236,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -6456,6 +6456,18 @@
       "attitudes_count": 812
     },
     {
+      "id": "5375486226335305",
+      "bid": "RvFJYqA6l",
+      "created_at": "Sun Dec 13 02:14:11 +0800 2026",
+      "text_excerpt": "有粉丝问接下去“啥也别做”是什么意思？<br />古人言畏之莫为也，现在称什么都不做，老外叫Do nothing。明白了吧<br />其实这四个字价值千金！听我道来～<br />十月初开始，微博发布“本次反弹不存在踏空”，避开了很多大V那时候喊散户的C浪抄底（至今至少亏50%以上），虽然中间本博提前猜中过几次日盘反弹，同时也提出了“不连续”。那么，在这里的人，基本可以分两类：一类是坚定忠诚的信任者，这类粉丝一直以来都是轻仓有的甚至空仓，偶尔做做日T。二类是关注很多人，关注很多",
+      "is_retweet": false,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 20,
+      "attitudes_count": 73
+    },
+    {
       "id": "5373199709901496",
       "bid": "RuIg2FxPy",
       "created_at": "Sun Dec 06 18:48:23 +0800 2026",
@@ -10908,6 +10920,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-11 21:00:12 UTC+8 (SCF v3)",
-  "total_count": 908
+  "last_updated": "2026-12-12 18:30:35 UTC+8 (SCF v3)",
+  "total_count": 909
 }
