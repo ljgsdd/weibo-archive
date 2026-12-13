@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4236,
+    "statuses_count": 4237,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -6456,6 +6456,18 @@
       "attitudes_count": 812
     },
     {
+      "id": "5375700454345213",
+      "bid": "RvLjvieo5",
+      "created_at": "Sun Dec 13 16:25:27 +0800 2026",
+      "text_excerpt": "下午接到表哥的电话，24号邀我喝喜酒：剃头（满月）酒，母子平安，取名周全！",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 3,
+      "comments_count": 148,
+      "attitudes_count": 372
+    },
+    {
       "id": "5375486226335305",
       "bid": "RvFJYqA6l",
       "created_at": "Sun Dec 13 02:14:11 +0800 2026",
@@ -10920,6 +10932,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-12 18:30:35 UTC+8 (SCF v3)",
-  "total_count": 909
+  "last_updated": "2026-12-13 09:00:17 UTC+8 (SCF v3)",
+  "total_count": 910
 }
