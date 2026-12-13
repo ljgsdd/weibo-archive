@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4237,
+    "statuses_count": 4238,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -6456,6 +6456,18 @@
       "attitudes_count": 812
     },
     {
+      "id": "5375726946618723",
+      "bid": "RvM0erLPB",
+      "created_at": "Sun Dec 13 18:10:43 +0800 2026",
+      "text_excerpt": "这里边，明年肯定会出现一些牛股：日线不涨停，月线涨不停，大V不播报，散户难发现，年涨幅50%的个股。 ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 90,
+      "attitudes_count": 325
+    },
+    {
       "id": "5375700454345213",
       "bid": "RvLjvieo5",
       "created_at": "Sun Dec 13 16:25:27 +0800 2026",
@@ -10932,6 +10944,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-13 09:00:17 UTC+8 (SCF v3)",
-  "total_count": 910
+  "last_updated": "2026-12-13 10:30:32 UTC+8 (SCF v3)",
+  "total_count": 911
 }
