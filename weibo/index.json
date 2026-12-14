@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4241,
+    "statuses_count": 4240,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -8700,6 +8700,18 @@
       "attitudes_count": 471
     },
     {
+      "id": "5376033140247556",
+      "bid": "RvTY612oQ",
+      "created_at": "Mon Dec 14 14:27:25 +0800 2026",
+      "text_excerpt": "上午雪花在地下，下午都飞天了。再去看下今天红盘包括涨停的个股，是不是周五“加仓目标线”？猜不透算了看不懂算了，人气也没了助威也没了，大V一句晚安居然有千人互动这世界太奇葩<span class=\"url-icon\"><img alt=\"[污]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/e6/201810_wu_mobile.png\" style=\"width:1em; height:1em",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 92,
+      "attitudes_count": 289
+    },
+    {
       "id": "5376002853437464",
       "bid": "RvTbfeqeY",
       "created_at": "Mon Dec 14 12:27:03 +0800 2026",
@@ -11004,6 +11016,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-14 04:30:39 UTC+8 (SCF v3)",
-  "total_count": 916
+  "last_updated": "2026-12-14 06:30:42 UTC+8 (SCF v3)",
+  "total_count": 917
 }
