@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4240,
+    "statuses_count": 4237,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -8700,6 +8700,18 @@
       "attitudes_count": 471
     },
     {
+      "id": "5376175410777250",
+      "bid": "RvXFz3gci",
+      "created_at": "Mon Dec 14 23:52:45 +0800 2026",
+      "text_excerpt": "纳斯达克“周线跌涨（先跌后涨）过程中下跌”，真的如此！<br />时隔两年于11月3号汇率6.6419提出最低点，真的如此！<br />与你无关对吧？你只会轻描淡写一眼而过，其实跟你的账户紧紧相连，只是你不知道原因罢了。<br />看不懂没关系，你只需知道全网（国）还有第二个人吗，能这样提前预判这些？ ",
+      "is_retweet": false,
+      "pics_count": 4,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 79,
+      "attitudes_count": 239
+    },
+    {
       "id": "5376033140247556",
       "bid": "RvTY612oQ",
       "created_at": "Mon Dec 14 14:27:25 +0800 2026",
@@ -11016,6 +11028,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-14 06:30:42 UTC+8 (SCF v3)",
-  "total_count": 917
+  "last_updated": "2026-12-14 17:00:30 UTC+8 (SCF v3)",
+  "total_count": 918
 }
