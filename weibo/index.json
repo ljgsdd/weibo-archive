@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4240,
+    "statuses_count": 4239,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -8700,6 +8700,18 @@
       "attitudes_count": 471
     },
     {
+      "id": "5375995768997527",
+      "bid": "RvSZOBKFp",
+      "created_at": "Mon Dec 14 11:58:55 +0800 2026",
+      "text_excerpt": "杭州的冬天是灰色的。这里的冬季，是灰太狼的冬眠栖地，喜羊羊被吓跑了。白雪皑皑，还停留在儿时的印记。你那儿下雪了吗？",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 24,
+      "attitudes_count": 82
+    },
+    {
       "id": "5375978111238375",
       "bid": "RvSxl5c9N",
       "created_at": "Mon Dec 14 10:48:44 +0800 2026",
@@ -10968,6 +10980,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-14 03:00:32 UTC+8 (SCF v3)",
-  "total_count": 913
+  "last_updated": "2026-12-14 04:00:47 UTC+8 (SCF v3)",
+  "total_count": 914
 }
