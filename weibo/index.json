@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4238,
+    "statuses_count": 4240,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -8700,6 +8700,30 @@
       "attitudes_count": 471
     },
     {
+      "id": "5375978111238375",
+      "bid": "RvSxl5c9N",
+      "created_at": "Mon Dec 14 10:48:44 +0800 2026",
+      "text_excerpt": "我的肉夹馍咋回事？天鹅肉做的飞上天了都…… ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 82,
+      "attitudes_count": 292
+    },
+    {
+      "id": "5375976134937273",
+      "bid": "RvSu9kIpr",
+      "created_at": "Mon Dec 14 10:40:54 +0800 2026",
+      "text_excerpt": "周五加仓的目标线，是不是今天八成以上的反弹个股？资金就是这么折腾的，散户看到了它又换地方去了过几天又回来了，提前能预知的毕竟是凤毛麟角，你来回追鞋都会跑丢，找块石头坐下吧喝喝茶 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 137,
+      "attitudes_count": 474
+    },
+    {
       "id": "5373515336515704",
       "bid": "RuQt7rl20",
       "created_at": "Mon Dec 07 15:42:33 +0800 2026",
@@ -10944,6 +10968,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-13 10:30:32 UTC+8 (SCF v3)",
-  "total_count": 911
+  "last_updated": "2026-12-14 03:00:32 UTC+8 (SCF v3)",
+  "total_count": 913
 }
