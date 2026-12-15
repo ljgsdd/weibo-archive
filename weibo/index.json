@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4239,
+    "statuses_count": 4238,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -3394,6 +3394,18 @@
       "reposts_count": 0,
       "comments_count": 83,
       "attitudes_count": 179
+    },
+    {
+      "id": "5376401348755808",
+      "bid": "Rw3xYAJMI",
+      "created_at": "Tue Dec 15 14:50:32 +0800 2026",
+      "text_excerpt": "今年的投资，实业，股市令太多太多人财富掏空，支离破碎，民风很差，戾气很重，希望这里的人心安，则有望。本博也少说市场讲些题外故事，阴冷的冬天总会过去的。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 149,
+      "attitudes_count": 411
     },
     {
       "id": "5376395926308423",
@@ -11052,6 +11064,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-15 06:30:52 UTC+8 (SCF v3)",
-  "total_count": 920
+  "last_updated": "2026-12-15 07:00:48 UTC+8 (SCF v3)",
+  "total_count": 921
 }
