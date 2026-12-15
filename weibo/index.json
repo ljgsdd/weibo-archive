@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4240,
+    "statuses_count": 4242,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,42 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5376561882598101",
+      "bid": "Rw7IUaTSR",
+      "created_at": "Wed Dec 16 01:28:27 +0800 2026",
+      "text_excerpt": "智商，是读万卷书。情商，是行万里路，是困难曲折中积累起情商。//<a href='/n/啊噢鹅鹅鹅鹅鹅'>@啊噢鹅鹅鹅鹅鹅</a>:俊哥，<span class=\"url-icon\"><img alt=\"[柯基]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/05/2025_Corgi_mobile.png\" style=\"width:1em; height:1em;\" /></span>得空",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 4,
+      "attitudes_count": 12
+    },
+    {
+      "id": "5376560913713135",
+      "bid": "Rw7HlfzXh",
+      "created_at": "Wed Dec 16 01:24:36 +0800 2026",
+      "text_excerpt": "我修改了几次，再要通俗只能说方言了//<a href='/n/单勤SQ'>@单勤SQ</a>:我读都读不懂<span class=\"url-icon\"><img alt=\"[污]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/e6/201810_wu_mobile.png\" style=\"width:1em; height:1em;\" /></span>",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 9,
+      "attitudes_count": 20
+    },
+    {
+      "id": "5376555897323790",
+      "bid": "Rw7zfuJfE",
+      "created_at": "Wed Dec 16 01:04:39 +0800 2026",
+      "text_excerpt": "（二）<br />房产，即是商品。前篇说了有其二大属性。多年以前在凤凰卫视一次访谈中我提到：任何一个行业，都没有房地产涉及到的产业链多！上到钢筋水泥，下到工地门口的快餐，涉及到的直接产业链至少上百个，衍生上下游上千个。一荣俱荣，一损俱损。房价的非理性涨跌，不是单靠一句话，一纸文就可以解决。中国贫富差距悬殊，城乡差距巨大，不能一概而论。应分“保障、改善、市场化”分类指导和监管，土地也需分别按“划拨、招标、拍卖”区别对待，使居者有其屋，不同的品质不同的价格满足不同的消费者。<br",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 40,
+      "attitudes_count": 99
     },
     {
       "id": "5376545927463510",
@@ -11088,6 +11124,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-15 16:30:37 UTC+8 (SCF v3)",
-  "total_count": 923
+  "last_updated": "2026-12-15 17:30:52 UTC+8 (SCF v3)",
+  "total_count": 926
 }
