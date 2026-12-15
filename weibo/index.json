@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4237,
+    "statuses_count": 4239,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -3394,6 +3394,30 @@
       "reposts_count": 0,
       "comments_count": 83,
       "attitudes_count": 179
+    },
+    {
+      "id": "5376395926308423",
+      "bid": "Rw3peqt6L",
+      "created_at": "Tue Dec 15 14:29:00 +0800 2026",
+      "text_excerpt": "某音直播买的，手扶一泡尿给冲没了<span class=\"url-icon\"><img alt=\"[流汗]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/56/2025_liuhan_mobile.png\" style=\"width:1em; height:1em;\" /></span>//<a href='/n/就是那道光_'>@就是那道光_</a>:指甲油都救不活它们",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 35,
+      "attitudes_count": 81
+    },
+    {
+      "id": "5376395024794949",
+      "bid": "Rw3nMk7nT",
+      "created_at": "Tue Dec 15 14:25:25 +0800 2026",
+      "text_excerpt": "十月初定调那些跟着大V抄底的散户今年不可能再回本，十月份定调A股今年年线收阴，十一月份定调年前无行情……后面哪怕再开几次常会哪怕降准降息都没用！<br />怒气不争，哀其不幸，食之无味，弃之不忍。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 83,
+      "attitudes_count": 291
     },
     {
       "id": "5373817761305055",
@@ -11028,6 +11052,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-14 17:00:30 UTC+8 (SCF v3)",
-  "total_count": 918
+  "last_updated": "2026-12-15 06:30:52 UTC+8 (SCF v3)",
+  "total_count": 920
 }
