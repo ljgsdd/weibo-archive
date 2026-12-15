@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4238,
+    "statuses_count": 4240,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,30 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5376545927463510",
+      "bid": "Rw7javjBc",
+      "created_at": "Wed Dec 16 00:25:03 +0800 2026",
+      "text_excerpt": "看得懂吗？继续写二？ ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 47,
+      "attitudes_count": 67
+    },
+    {
+      "id": "5376544694602345",
+      "bid": "Rw7hbjjhn",
+      "created_at": "Wed Dec 16 00:20:09 +0800 2026",
+      "text_excerpt": "很多人疑惑，为什么这几年经济会如此之差？本以为疫情三年最差，没想到后面几年越来越差！其实这是可以预见的，翻阅几年前微博写的，都有预判到当今的社会经济，有些说的比较隐晦，包括在22年元旦微博提到“房价将开始下跌”，提到网购、某音等平台对实体的冲击等等，都有提到。经济层面，中国最不缺的就是专家，但都是马后炮，犹如统计部门。经济发展有其规律，但它不是单纯的熊牛转换，更不是自然规律，而是人为因素所致。<br />涉及的因素方方面面，国内不缺清醒者，也不缺前瞻者，但基本都是沉默者。<b",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 41,
+      "attitudes_count": 130
     },
     {
       "id": "5371713609273258",
@@ -11064,6 +11088,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-15 07:00:48 UTC+8 (SCF v3)",
-  "total_count": 921
+  "last_updated": "2026-12-15 16:30:37 UTC+8 (SCF v3)",
+  "total_count": 923
 }
