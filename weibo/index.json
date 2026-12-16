@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4241,
+    "statuses_count": 4244,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,18 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5376897494288685",
+      "bid": "RwgsdhZGl",
+      "created_at": "Wed Dec 16 23:42:03 +0800 2026",
+      "text_excerpt": "吃过两次海底捞，量少价贵预制菜，这是孩子说的。用情绪来迎合食客在他处得不到的“尊贵”，这是我说的。<br />从此，不再跨入一步。街头巷尾随处一家火锅店，都比它有烟火气。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 76,
+      "attitudes_count": 216
     },
     {
       "id": "5376798653153662",
@@ -5494,6 +5506,30 @@
       "reposts_count": 1,
       "comments_count": 28,
       "attitudes_count": 41
+    },
+    {
+      "id": "5376914739956917",
+      "bid": "RwgU1FMfr",
+      "created_at": "Thu Dec 17 00:50:35 +0800 2026",
+      "text_excerpt": "说它会修正一下，半小时后美股拉红<span class=\"url-icon\"><img alt=\"[哈哈]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c5/201810_haha_mobile.png\" style=\"width:1em; height:1em;\" /></span>这就是你们口中的神奇//<a href='/n/菩提树下那道光'>@菩提树下那道光</a>:接下来它会修正一",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 11,
+      "attitudes_count": 30
+    },
+    {
+      "id": "5376904820953130",
+      "bid": "RwgE23ZX4",
+      "created_at": "Thu Dec 17 00:11:10 +0800 2026",
+      "text_excerpt": "很多人认为汇率跟我有啥关系，你仔细看看下面两张图，有什么关联？有什么影响？那对A股有没有影响？<br />要自己研究的呀，每次都要答案那要教室干嘛？ ",
+      "is_retweet": false,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 43,
+      "attitudes_count": 176
     },
     {
       "id": "5374568837153882",
@@ -11136,6 +11172,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-16 09:30:24 UTC+8 (SCF v3)",
-  "total_count": 927
+  "last_updated": "2026-12-16 17:00:34 UTC+8 (SCF v3)",
+  "total_count": 930
 }
