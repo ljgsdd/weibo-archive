@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4242,
+    "statuses_count": 4241,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,18 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5376798653153662",
+      "bid": "RwdSNdepw",
+      "created_at": "Wed Dec 16 17:09:17 +0800 2026",
+      "text_excerpt": "九连阳了！11.3号～太神了无语🙄 ",
+      "is_retweet": false,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 102,
+      "attitudes_count": 258
     },
     {
       "id": "5376561882598101",
@@ -11124,6 +11136,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-15 17:30:52 UTC+8 (SCF v3)",
-  "total_count": 926
+  "last_updated": "2026-12-16 09:30:24 UTC+8 (SCF v3)",
+  "total_count": 927
 }
