@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4243,
+    "statuses_count": 4244,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -5506,6 +5506,18 @@
       "reposts_count": 1,
       "comments_count": 28,
       "attitudes_count": 41
+    },
+    {
+      "id": "5377041819242148",
+      "bid": "RwkcZCMiU",
+      "created_at": "Thu Dec 17 09:15:33 +0800 2026",
+      "text_excerpt": "2050年，老粉告诉他们什么意思？<br />叫你们翻看所有微博偏不听宁可到处张望…… ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 93,
+      "attitudes_count": 342
     },
     {
       "id": "5376928462932092",
@@ -11184,6 +11196,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-16 18:00:10 UTC+8 (SCF v3)",
-  "total_count": 931
+  "last_updated": "2026-12-17 01:30:14 UTC+8 (SCF v3)",
+  "total_count": 932
 }
