@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4244,
+    "statuses_count": 4245,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -5506,6 +5506,30 @@
       "reposts_count": 1,
       "comments_count": 28,
       "attitudes_count": 41
+    },
+    {
+      "id": "5377135360869930",
+      "bid": "RwmDS3Ej8",
+      "created_at": "Thu Dec 17 15:27:15 +0800 2026",
+      "text_excerpt": "大致看了下，虽然这个月指甲油失效，但月线反弹收阳的个股，会超过一半以上，你觉得呢 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 60,
+      "attitudes_count": 161
+    },
+    {
+      "id": "5377134178599895",
+      "bid": "RwmBXA5dZ",
+      "created_at": "Thu Dec 17 15:22:33 +0800 2026",
+      "text_excerpt": "这脑子也只能在A股混了<span class=\"url-icon\"><img alt=\"[污]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/e6/201810_wu_mobile.png\" style=\"width:1em; height:1em;\" /></span>//<a href='/n/2026暴脾气牛'>@2026暴脾气牛</a>:现在是攒钱还是攒股票<span class=\"u",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 45,
+      "attitudes_count": 126
     },
     {
       "id": "5377120861684828",
@@ -11232,6 +11256,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-17 06:30:48 UTC+8 (SCF v3)",
-  "total_count": 935
+  "last_updated": "2026-12-17 07:30:47 UTC+8 (SCF v3)",
+  "total_count": 937
 }
