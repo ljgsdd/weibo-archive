@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4245,
+    "statuses_count": 4243,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -5506,6 +5506,18 @@
       "reposts_count": 1,
       "comments_count": 28,
       "attitudes_count": 41
+    },
+    {
+      "id": "5377258781933897",
+      "bid": "RwpQW875T",
+      "created_at": "Thu Dec 17 23:37:40 +0800 2026",
+      "text_excerpt": "昨天说汇率得修正一下，今天即刻终止九连阳。（图一图二）<br />周一说纳斯达克周线会“先跌后涨”，就有一些人来喷，拿放大镜看下，这周周线涨了没？<br />别再质疑这道光。 ",
+      "is_retweet": false,
+      "pics_count": 5,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 73,
+      "attitudes_count": 248
     },
     {
       "id": "5377135360869930",
@@ -11256,6 +11268,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-17 07:30:47 UTC+8 (SCF v3)",
-  "total_count": 937
+  "last_updated": "2026-12-17 17:00:41 UTC+8 (SCF v3)",
+  "total_count": 938
 }
