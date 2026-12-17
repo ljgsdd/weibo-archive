@@ -5508,6 +5508,18 @@
       "attitudes_count": 41
     },
     {
+      "id": "5377120861684828",
+      "bid": "Rwmgu74iE",
+      "created_at": "Thu Dec 17 14:29:38 +0800 2026",
+      "text_excerpt": "二周前提出的“目标10周线”，今天回过去看，八成股反弹到了吧？这就是预判<br />值6元吗 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 14,
+      "attitudes_count": 95
+    },
+    {
       "id": "5377093455577603",
       "bid": "RwlyhnoZl",
       "created_at": "Thu Dec 17 12:40:44 +0800 2026",
@@ -11220,6 +11232,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-17 05:00:30 UTC+8 (SCF v3)",
-  "total_count": 934
+  "last_updated": "2026-12-17 06:30:48 UTC+8 (SCF v3)",
+  "total_count": 935
 }
