@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4247,
+    "statuses_count": 4244,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -10836,6 +10836,18 @@
       "attitudes_count": 0
     },
     {
+      "id": "5377482208316963",
+      "bid": "RwvFiyTCz",
+      "created_at": "Fri Dec 18 14:25:30 +0800 2026",
+      "text_excerpt": "这是上午最高点说的，评论区很多人空仓了，执行力很强，空仓了就别回来了中国股市就是圈钱市<span class=\"url-icon\"><img alt=\"[闭嘴]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/05/201810_bizui_mobile.png\" style=\"width:1em; height:1em;\" /></span>",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 64,
+      "attitudes_count": 198
+    },
+    {
       "id": "5377436642184976",
       "bid": "RwutO9apy",
       "created_at": "Fri Dec 18 11:24:26 +0800 2026",
@@ -11328,6 +11340,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-18 03:30:20 UTC+8 (SCF v3)",
-  "total_count": 943
+  "last_updated": "2026-12-18 06:30:33 UTC+8 (SCF v3)",
+  "total_count": 944
 }
