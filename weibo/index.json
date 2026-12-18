@@ -7644,6 +7644,18 @@
       "attitudes_count": 193
     },
     {
+      "id": "5377666398290231",
+      "bid": "RwAsnyMFp",
+      "created_at": "Sat Dec 19 02:37:24 +0800 2026",
+      "text_excerpt": "强劲的美股，周线按预判收涨，22000不去了！<br />可悲的A股，自己拯救不了，全球都无法拯救！ ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 21,
+      "attitudes_count": 45
+    },
+    {
       "id": "5375163988443692",
       "bid": "RvxmezqAA",
       "created_at": "Sat Dec 12 04:53:43 +0800 2026",
@@ -11340,6 +11352,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-18 06:30:33 UTC+8 (SCF v3)",
-  "total_count": 944
+  "last_updated": "2026-12-18 19:00:14 UTC+8 (SCF v3)",
+  "total_count": 945
 }
