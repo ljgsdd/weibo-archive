@@ -10836,6 +10836,18 @@
       "attitudes_count": 0
     },
     {
+      "id": "5377417931653216",
+      "bid": "RwtZD6W4M",
+      "created_at": "Fri Dec 18 10:10:04 +0800 2026",
+      "text_excerpt": "上周说的“反弹目标周线”八成个股已经完成！<br />菩提树下，还有人吗？ ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 198,
+      "attitudes_count": 520
+    },
+    {
       "id": "5374947343207568",
       "bid": "RvrIOdsqY",
       "created_at": "Fri Dec 11 14:32:51 +0800 2026",
@@ -11268,6 +11280,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-17 17:00:41 UTC+8 (SCF v3)",
-  "total_count": 938
+  "last_updated": "2026-12-18 02:30:17 UTC+8 (SCF v3)",
+  "total_count": 939
 }
