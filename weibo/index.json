@@ -6696,6 +6696,18 @@
       "attitudes_count": 812
     },
     {
+      "id": "5378169645303638",
+      "bid": "RwNy4mfIy",
+      "created_at": "Sun Dec 20 11:57:08 +0800 2026",
+      "text_excerpt": "没有真爱粉标识的最好别露面，会见光S。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 75,
+      "attitudes_count": 107
+    },
+    {
       "id": "5375726946618723",
       "bid": "RvM0erLPB",
       "created_at": "Sun Dec 13 18:10:43 +0800 2026",
@@ -11352,6 +11364,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-18 19:00:14 UTC+8 (SCF v3)",
-  "total_count": 945
+  "last_updated": "2026-12-20 04:00:14 UTC+8 (SCF v3)",
+  "total_count": 946
 }
