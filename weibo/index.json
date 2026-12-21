@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4243,
+    "statuses_count": 4244,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -8964,6 +8964,18 @@
       "attitudes_count": 471
     },
     {
+      "id": "5378559121293392",
+      "bid": "RwXGg5qta",
+      "created_at": "Mon Dec 21 13:44:45 +0800 2026",
+      "text_excerpt": "月初的策略是“啥也不做”～维持到月底。个股第一目标收复10周线后～“一步两回头”进入第二目标收复20周线，完成第一阶段反弹。",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 89,
+      "attitudes_count": 298
+    },
+    {
       "id": "5378541589103743",
       "bid": "RwXdYCciz",
       "created_at": "Mon Dec 21 12:35:06 +0800 2026",
@@ -11376,6 +11388,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-21 05:00:20 UTC+8 (SCF v3)",
-  "total_count": 947
+  "last_updated": "2026-12-21 06:00:19 UTC+8 (SCF v3)",
+  "total_count": 948
 }
