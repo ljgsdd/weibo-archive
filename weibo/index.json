@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4246,
+    "statuses_count": 4248,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -3478,6 +3478,30 @@
       "reposts_count": 0,
       "comments_count": 83,
       "attitudes_count": 179
+    },
+    {
+      "id": "5378935992355029",
+      "bid": "Rx7u79SEl",
+      "created_at": "Tue Dec 22 14:42:19 +0800 2026",
+      "text_excerpt": "楚改成除//<a href='/n/菩提树下那道光'>@菩提树下那道光</a>:不是每个股都涨到20周线，那要暴涨3800点可能吗？你要去看那些强势股涨到20周线，即会影响指数回撤，那些长期在底部趴着的注意年度业绩基本面，这次，是市场清楚ST股的一次行动。收好，没处没人跟你说这些<span class=\"url-icon\"><img alt=\"[鲜花]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/norm",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 52,
+      "attitudes_count": 138
+    },
+    {
+      "id": "5378935573185080",
+      "bid": "Rx7trdmAg",
+      "created_at": "Tue Dec 22 14:40:39 +0800 2026",
+      "text_excerpt": "不是每个股都涨到20周线，那要暴涨3800点可能吗？你要去看那些强势股涨到20周线，即会影响指数回撤，那些长期在底部趴着的注意年度业绩基本面，这次，是市场清楚ST股的一次行动。收好，没处没人跟你说这些<span class=\"url-icon\"><img alt=\"[鲜花]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c8/201810_xianhua_mobile.png\" style=\"",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 58,
+      "attitudes_count": 186
     },
     {
       "id": "5378932362973391",
@@ -11412,6 +11436,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-22 06:30:32 UTC+8 (SCF v3)",
-  "total_count": 950
+  "last_updated": "2026-12-22 07:00:19 UTC+8 (SCF v3)",
+  "total_count": 952
 }
