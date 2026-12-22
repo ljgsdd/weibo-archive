@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4248,
+    "statuses_count": 4246,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -3478,6 +3478,18 @@
       "reposts_count": 0,
       "comments_count": 83,
       "attitudes_count": 179
+    },
+    {
+      "id": "5378951205618296",
+      "bid": "Rx7SEnzzG",
+      "created_at": "Tue Dec 22 15:42:46 +0800 2026",
+      "text_excerpt": "刚好两个月，回过头看是否唏嘘不已？浪费时间浪费精力浪费了钱。<br />还是要选择“坚信”，老粉都是“笃信”。2026马上要翻篇了这一年～再也不见！ ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 137,
+      "attitudes_count": 390
     },
     {
       "id": "5378935992355029",
@@ -11436,6 +11448,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-22 07:00:19 UTC+8 (SCF v3)",
-  "total_count": 952
+  "last_updated": "2026-12-22 08:30:16 UTC+8 (SCF v3)",
+  "total_count": 953
 }
