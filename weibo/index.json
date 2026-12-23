@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4247,
+    "statuses_count": 4248,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,30 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5379429602955618",
+      "bid": "RxkkgcoTg",
+      "created_at": "Wed Dec 23 23:23:45 +0800 2026",
+      "text_excerpt": "这还需要年底统计吗？夏天我就给它定论了！ <a  href=\"https://weibo.cn/sinaurl?u=https%3A%2F%2Fwx2.sinaimg.cn%2Flarge%2F3bc1f9cdgy1ikb817b6bxj20wr0e7n0m.jpg\" data-hide=\"\"><span class='url-icon'><img style='width: 1rem;height: 1rem' src='https://h5.sinaimg.cn/uplo",
+      "is_retweet": true,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 41,
+      "attitudes_count": 115
+    },
+    {
+      "id": "5379425513505660",
+      "bid": "RxkdFeHYU",
+      "created_at": "Wed Dec 23 23:07:30 +0800 2026",
+      "text_excerpt": "人家过年至少讲究点人情味！ ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 98,
+      "attitudes_count": 295
     },
     {
       "id": "5379324552161084",
@@ -11460,6 +11484,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-23 08:30:27 UTC+8 (SCF v3)",
-  "total_count": 954
+  "last_updated": "2026-12-23 16:00:51 UTC+8 (SCF v3)",
+  "total_count": 956
 }
