@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4249,
+    "statuses_count": 4252,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -11064,6 +11064,54 @@
       "attitudes_count": 0
     },
     {
+      "id": "5379808588464902",
+      "bid": "Rxubwzw6G",
+      "created_at": "Fri Dec 25 00:29:42 +0800 2026",
+      "text_excerpt": "元旦过后，根据助威排序关注50人，重要微博“我关注的人”可见。这样公平，也没了黑粉。 ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 1,
+      "attitudes_count": 19
+    },
+    {
+      "id": "5379806809555938",
+      "bid": "Rxu8EE5W2",
+      "created_at": "Fri Dec 25 00:22:38 +0800 2026",
+      "text_excerpt": "不是真爱粉的统统毙了，给你五分钟思考//<a href='/n/萱草6638'>@萱草6638</a>:其实我真的看不懂<span class=\"url-icon\"><img alt=\"[笑cry]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/f1/201810_xiaoku_mobile.png\" style=\"width:1em; height:1em;\" /></span><span ",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 9,
+      "attitudes_count": 27
+    },
+    {
+      "id": "5379806503373912",
+      "bid": "Rxu8ae9HW",
+      "created_at": "Fri Dec 25 00:21:25 +0800 2026",
+      "text_excerpt": "居然敢来这里质疑，走错地方了<span class=\"url-icon\"><img alt=\"[哈哈]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c5/201810_haha_mobile.png\" style=\"width:1em; height:1em;\" /></span>//<a href='/n/菩提树下那道光'>@菩提树下那道光</a>:你等不到了～啪！//<a href='/",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 11,
+      "attitudes_count": 39
+    },
+    {
+      "id": "5379806201381876",
+      "bid": "Rxu7G5Nuk",
+      "created_at": "Fri Dec 25 00:20:13 +0800 2026",
+      "text_excerpt": "你等不到了～啪！//<a href='/n/牧羊寓言'>@牧羊寓言</a>: 等验证//<a href='/n/菩提树下那道光'>@菩提树下那道光</a>:明年这时，不会少于千个。",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 22,
+      "attitudes_count": 53
+    },
+    {
       "id": "5377482208316963",
       "bid": "RwvFiyTCz",
       "created_at": "Fri Dec 18 14:25:30 +0800 2026",
@@ -11568,6 +11616,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-24 06:00:13 UTC+8 (SCF v3)",
-  "total_count": 963
+  "last_updated": "2026-12-24 16:30:43 UTC+8 (SCF v3)",
+  "total_count": 967
 }
