@@ -5604,6 +5604,30 @@
       "attitudes_count": 41
     },
     {
+      "id": "5379602111530325",
+      "bid": "RxoOv6q6F",
+      "created_at": "Thu Dec 24 10:49:14 +0800 2026",
+      "text_excerpt": "昨天14:19是第一个分时低点，这个发博时间是第二个分时低点。看下是不是精确到分？",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 117,
+      "attitudes_count": 228
+    },
+    {
+      "id": "5379600672884010",
+      "bid": "RxoMbc6gi",
+      "created_at": "Thu Dec 24 10:43:31 +0800 2026",
+      "text_excerpt": "这里要强调一点：由于A股散户与机构消息不对称，几乎所有券商媒体，财经媒体的报道，都是故意让你看到（几年前微博有详细写过）。散户能看到的各载体报道都是拿来割韭菜的。<br />上市企业年度预报，机构在这个月都可以得到，而散户却要在二三个月后才公开知道！因此，大家对照本次微博10周线，20周线反弹提出的时间点，对照自己手里个股，基本可以判断本年度业绩和基本面，防止踩雷。拿走，不谢。",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 78,
+      "attitudes_count": 295
+    },
+    {
       "id": "5379595991259014",
       "bid": "RxoED5hwG",
       "created_at": "Thu Dec 24 10:24:55 +0800 2026",
@@ -11532,6 +11556,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-24 02:30:19 UTC+8 (SCF v3)",
-  "total_count": 960
+  "last_updated": "2026-12-24 03:00:16 UTC+8 (SCF v3)",
+  "total_count": 962
 }
