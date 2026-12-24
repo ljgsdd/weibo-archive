@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4252,
+    "statuses_count": 4253,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -11064,6 +11064,30 @@
       "attitudes_count": 0
     },
     {
+      "id": "5379815101169981",
+      "bid": "Rxum24UmF",
+      "created_at": "Fri Dec 25 00:55:35 +0800 2026",
+      "text_excerpt": "十月份的时候，本博提到过你们这批人，一是今年无法回本。二是后面会越亏越多。<br />还记得吗？今天回过头看是不是？<br />问题是大V说四月份逃顶十月份抄底没错<span class=\"url-icon\"><img alt=\"[允悲]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/65/201810_ybnew_mobile.png\" style=\"width:1em; height:1e",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 11,
+      "attitudes_count": 42
+    },
+    {
+      "id": "5379813323047203",
+      "bid": "RxujacMIr",
+      "created_at": "Fri Dec 25 00:48:31 +0800 2026",
+      "text_excerpt": "为什么昨天说这几天要大家抽时间好好复盘：因为这些天好多股会有突击现象，也有一些股会做年线，以提供明年的50%走势。很多人问如何复盘？大多数人都会复盘，90%人都去看涨幅榜，但绝大多数人不会知道：复盘是有特定时期的，它包括特定时间节点、外围转折点、A股交叉口、期汇股变盘口等等因素组成的时间窗口，这几天或某天的复盘，能发现其他时间无法复盘到的精华。",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 40,
+      "attitudes_count": 100
+    },
+    {
       "id": "5379808588464902",
       "bid": "Rxubwzw6G",
       "created_at": "Fri Dec 25 00:29:42 +0800 2026",
@@ -11616,6 +11640,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-24 16:30:43 UTC+8 (SCF v3)",
-  "total_count": 967
+  "last_updated": "2026-12-24 17:00:35 UTC+8 (SCF v3)",
+  "total_count": 969
 }
