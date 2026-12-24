@@ -5604,6 +5604,18 @@
       "attitudes_count": 41
     },
     {
+      "id": "5379648597002990",
+      "bid": "Rxq1ttnNs",
+      "created_at": "Thu Dec 24 13:53:57 +0800 2026",
+      "text_excerpt": "这几天好好复盘，明年这时不少于1000个！我把它留在评论区，待验证。如果我离开微博了此号应该会在的。",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 95,
+      "attitudes_count": 282
+    },
+    {
       "id": "5379602111530325",
       "bid": "RxoOv6q6F",
       "created_at": "Thu Dec 24 10:49:14 +0800 2026",
@@ -11556,6 +11568,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-24 03:00:16 UTC+8 (SCF v3)",
-  "total_count": 962
+  "last_updated": "2026-12-24 06:00:13 UTC+8 (SCF v3)",
+  "total_count": 963
 }
