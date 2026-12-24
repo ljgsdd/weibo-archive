@@ -1,0 +1,37 @@
+{
+  "id": "5379602111530325",
+  "mid": "5379602111530325",
+  "bid": "RxoOv6q6F",
+  "created_at": "Thu Dec 24 10:49:14 +0800 2026",
+  "text_html": "昨天14:19是第一个分时低点，这个发博时间是第二个分时低点。看下是不是精确到分？",
+  "text_raw": "昨天14:19是第一个分时低点，这个发博时间是第二个分时低点。看下是不是精确到分？",
+  "source": "",
+  "region_name": "发布于 浙江",
+  "reposts_count": 0,
+  "comments_count": 117,
+  "attitudes_count": 228,
+  "pic_ids": [],
+  "pics": [],
+  "local_pics": [],
+  "video_url": "",
+  "video_cover": "",
+  "is_long_text": false,
+  "is_retweet": true,
+  "retweeted": {
+    "id": "5379593647161894",
+    "mid": "5379593647161894",
+    "bid": "RxoAQu38q",
+    "user_name": "菩提树下那道光",
+    "user_id": 1002568141,
+    "created_at": "Thu Dec 24 10:15:36 +0800 2026",
+    "text_html": "昨天发博14:19我先去探路了哈 ",
+    "is_long_text": false,
+    "pics": [
+      "https://wx1.sinaimg.cn/mw2000/3bc1f9cdgy1ikbqus2tm8j20wr10ztef.jpg"
+    ],
+    "local_pics": [
+      "weibo/images/3bc1f9cdgy1ikbqus2tm8j20wr10ztef.jpg"
+    ]
+  },
+  "url": "https://weibo.com/1002568141/RxoOv6q6F"
+}
