@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4261,
+    "statuses_count": 4260,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -11064,6 +11064,30 @@
       "attitudes_count": 0
     },
     {
+      "id": "5379827176834784",
+      "bid": "RxuFvsG2s",
+      "created_at": "Fri Dec 25 01:43:34 +0800 2026",
+      "text_excerpt": "哪个？好多人在说……//<a href='/n/造心先生'>@造心先生</a>:谢谢俊哥喜羊羊与灰太狼//<a href='/n/菩提树下那道光'>@菩提树下那道光</a>:钱，哪里都可以去赚，唯一不能去赚散户的钱！//<a href='/n/油鹽不進的四季豆x'>@油鹽不進的四季豆x</a>:俊哥，你是不忍心我们花钱吗？总感觉你对我们很好，无私分享，可惜市场太差了<span class=\"url-icon\"><img alt=\"[泪]\" src=\"https://face.",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 8,
+      "attitudes_count": 15
+    },
+    {
+      "id": "5379823876703083",
+      "bid": "RxuAbs7Mf",
+      "created_at": "Fri Dec 25 01:30:27 +0800 2026",
+      "text_excerpt": "钱，哪里都可以去赚，唯一不能去赚散户的钱！//<a href='/n/油鹽不進的四季豆x'>@油鹽不進的四季豆x</a>:俊哥，你是不忍心我们花钱吗？总感觉你对我们很好，无私分享，可惜市场太差了<span class=\"url-icon\"><img alt=\"[泪]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/87/201810_lei_mobile.png\" style=\"width:1e",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 32,
+      "attitudes_count": 52
+    },
+    {
       "id": "5379823598043326",
       "bid": "RxuzJxKr4",
       "created_at": "Fri Dec 25 01:29:21 +0800 2026",
@@ -11736,6 +11760,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-24 17:30:36 UTC+8 (SCF v3)",
-  "total_count": 977
+  "last_updated": "2026-12-24 18:00:18 UTC+8 (SCF v3)",
+  "total_count": 979
 }
