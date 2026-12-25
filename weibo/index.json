@@ -4,7 +4,7 @@
     "screen_name": "菩提树下那道光",
     "description": "",
     "followers_count": "15.1万",
-    "follow_count": 1,
+    "follow_count": 2,
     "statuses_count": 4250,
     "verified": false,
     "verified_reason": "",
@@ -11064,6 +11064,18 @@
       "attitudes_count": 0
     },
     {
+      "id": "5380020287571332",
+      "bid": "RxzGYvLEg",
+      "created_at": "Fri Dec 25 14:30:55 +0800 2026",
+      "text_excerpt": "本来就互关前50人发博，特殊时期，维持现状，雨露均沾<span class=\"url-icon\"><img alt=\"[鲜花]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c8/201810_xianhua_mobile.png\" style=\"width:1em; height:1em;\" /></span> ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 2,
+      "comments_count": 409,
+      "attitudes_count": 1050
+    },
+    {
       "id": "5380005037084081",
       "bid": "RxzintITn",
       "created_at": "Fri Dec 25 13:30:19 +0800 2026",
@@ -11772,6 +11784,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-25 06:00:30 UTC+8 (SCF v3)",
-  "total_count": 980
+  "last_updated": "2026-12-25 08:00:26 UTC+8 (SCF v3)",
+  "total_count": 981
 }
