@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4260,
+    "statuses_count": 4250,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -11064,6 +11064,18 @@
       "attitudes_count": 0
     },
     {
+      "id": "5380005037084081",
+      "bid": "RxzintITn",
+      "created_at": "Fri Dec 25 13:30:19 +0800 2026",
+      "text_excerpt": "下周一～干它！//<a href='/n/菩提树下那道光'>@菩提树下那道光</a>:月底前最后一周可博下反弹。",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 212,
+      "attitudes_count": 543
+    },
+    {
       "id": "5379827176834784",
       "bid": "RxuFvsG2s",
       "created_at": "Fri Dec 25 01:43:34 +0800 2026",
@@ -11760,6 +11772,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-24 18:00:18 UTC+8 (SCF v3)",
-  "total_count": 979
+  "last_updated": "2026-12-25 06:00:30 UTC+8 (SCF v3)",
+  "total_count": 980
 }
