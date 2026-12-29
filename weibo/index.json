@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4251,
+    "statuses_count": 4252,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,18 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5381614689059714",
+      "bid": "RyfaAC0Qq",
+      "created_at": "Wed Dec 30 00:06:30 +0800 2026",
+      "text_excerpt": "上周预计“周一～干”盲猜周二开始反弹，今日盘中超4000个股红盘，亚太市场也配合得很好，放在以前，创业板反弹3%是很正常的走势，然空头连续几十天做空，稍有苗头就反手做空。周二也不例外（图一盘后数据）。今年的A股全球倒数第一，微博九月份就预测到了但人为因素起到了催化剂的作用。<br />图二，是十月的微博，也正是大V呼喊C浪抄底、“一剑封喉”的创业板2886点，微博提出这些散户后面会越亏越多，一年内无法回本。也暗喻了二个月前提出的“年内无行情”！<br />市场永远是对的，虽有",
+      "is_retweet": false,
+      "pics_count": 2,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 75,
+      "attitudes_count": 178
     },
     {
       "id": "5379429602955618",
@@ -11796,6 +11808,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-29 11:30:23 UTC+8 (SCF v3)",
-  "total_count": 982
+  "last_updated": "2026-12-29 16:30:19 UTC+8 (SCF v3)",
+  "total_count": 983
 }
