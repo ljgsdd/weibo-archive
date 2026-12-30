@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4251,
+    "statuses_count": 4252,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,18 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5381867983341243",
+      "bid": "RylL8e1d1",
+      "created_at": "Wed Dec 30 16:53:00 +0800 2026",
+      "text_excerpt": "月初提到市场“挤出效应还会继续”，一个月过去，A股又多了几十个1～2元以下的个股，它们通过无量拉升和放量跌停再缩量连续跌停的方式，把剩余的筹码派发给追涨的散户，然后退市。<br />用权重进行指数“维稳”，用市场机制进行价格退市，这就是这波行情连续下跌的主要原因。毫无疑问，这是由管理层指示精神下的“市场化退市”，明年上半年，A股将达到上百个股票触价机制强制退市。散户只是消息闭塞而已。<br />在月初微博提出“挤出效应会继续”，市场除了权重板块，其他几乎泥石俱下。这里难免有大",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 66,
+      "attitudes_count": 182
     },
     {
       "id": "5381817537923705",
@@ -11820,6 +11832,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-30 06:00:11 UTC+8 (SCF v3)",
-  "total_count": 984
+  "last_updated": "2026-12-30 09:00:14 UTC+8 (SCF v3)",
+  "total_count": 985
 }
