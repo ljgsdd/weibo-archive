@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4252,
+    "statuses_count": 4251,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -1462,6 +1462,18 @@
       "reposts_count": 20,
       "comments_count": 959,
       "attitudes_count": 2283
+    },
+    {
+      "id": "5381817537923705",
+      "bid": "RykrLxfjH",
+      "created_at": "Wed Dec 30 13:32:33 +0800 2026",
+      "text_excerpt": "一个国家真正的强大，绝不是航母、战机。军事只不过是门槛，是保护国家发展的成果。真正的强大是民心，是根基。是民生，是纽带。<br />没有民生托底，再强大的军事只是权力武器。没有民心支撑，再闪烁的霓虹也是空中楼阁。真正强大的国家，不是让民众为国家发展而付出一切，而是让发展成果的强大实惠，真正落实到每一个普通人身上！<br />得民心者，天下自会同行。",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 6,
+      "comments_count": 238,
+      "attitudes_count": 681
     },
     {
       "id": "5381614689059714",
@@ -11808,6 +11820,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-29 16:30:19 UTC+8 (SCF v3)",
-  "total_count": 983
+  "last_updated": "2026-12-30 06:00:11 UTC+8 (SCF v3)",
+  "total_count": 984
 }
