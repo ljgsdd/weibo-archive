@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4253,
+    "statuses_count": 4256,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -5650,6 +5650,42 @@
       "reposts_count": 1,
       "comments_count": 28,
       "attitudes_count": 41
+    },
+    {
+      "id": "5382193183722359",
+      "bid": "RyudEfCm3",
+      "created_at": "Thu Dec 31 14:25:14 +0800 2026",
+      "text_excerpt": "多少仓位过节？<br />上周说的“下周一～干”的仓位过节即可。 ",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 94,
+      "attitudes_count": 269
+    },
+    {
+      "id": "5382188888757613",
+      "bid": "Ryu6IAKfP",
+      "created_at": "Thu Dec 31 14:08:10 +0800 2026",
+      "text_excerpt": "我一发博就继续拉升<span class=\"url-icon\"><img alt=\"[哈哈]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c5/201810_haha_mobile.png\" style=\"width:1em; height:1em;\" /></span>才这么点人气<span class=\"url-icon\"><img alt=\"[允悲]\" src=\"https://fac",
+      "is_retweet": true,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 117,
+      "attitudes_count": 320
+    },
+    {
+      "id": "5382183420432858",
+      "bid": "RytXU1OBA",
+      "created_at": "Thu Dec 31 13:46:26 +0800 2026",
+      "text_excerpt": "这一年，我们风雨同舟。这一年，我们日夜相伴。这一年，我们再也不见！<br />还有十个小时，所有的烦恼和阴霾将彻底远离。<br />点赞助威，时来运转即将到来！<span class=\"url-icon\"><img alt=\"[鲜花]\" src=\"https://face.t.sinajs.cn/t4/appstyle/expression/ext/normal/c8/201810_xianhua_mobile.png\" style=\"width:1em; height:1e",
+      "is_retweet": false,
+      "pics_count": 0,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 351,
+      "attitudes_count": 1147
     },
     {
       "id": "5382165883785414",
@@ -11844,6 +11880,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-31 05:00:17 UTC+8 (SCF v3)",
-  "total_count": 986
+  "last_updated": "2026-12-31 06:30:36 UTC+8 (SCF v3)",
+  "total_count": 989
 }
