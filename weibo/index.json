@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4255,
+    "statuses_count": 4256,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -11160,6 +11160,18 @@
       "attitudes_count": 0
     },
     {
+      "id": "5382352772542712",
+      "bid": "Ryyn3aFtu",
+      "created_at": "Fri Jan 01 00:59:23 +0800 2027",
+      "text_excerpt": "杭州物价贵不贵？半夜一碗面条钱。<br />你说面条加了啥？片儿川加一大排。<br />都说杭州宜居地？月入万元睡桥洞。 ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 0,
+      "comments_count": 5,
+      "attitudes_count": 28
+    },
+    {
       "id": "5382337863098146",
       "bid": "RyxZ0cZY6",
       "created_at": "Fri Jan 01 00:00:08 +0800 2027",
@@ -11892,6 +11904,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-31 16:30:19 UTC+8 (SCF v3)",
-  "total_count": 990
+  "last_updated": "2026-12-31 17:00:38 UTC+8 (SCF v3)",
+  "total_count": 991
 }
