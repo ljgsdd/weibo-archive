@@ -5,7 +5,7 @@
     "description": "",
     "followers_count": "15.1万",
     "follow_count": 1,
-    "statuses_count": 4256,
+    "statuses_count": 4255,
     "verified": false,
     "verified_reason": "",
     "avatar_hd": "https://wx4.sinaimg.cn/orj480/3bc1f9cdly8huxibsrjmcj20e80e874j.jpg"
@@ -11160,6 +11160,18 @@
       "attitudes_count": 0
     },
     {
+      "id": "5382337863098146",
+      "bid": "RyxZ0cZY6",
+      "created_at": "Fri Jan 01 00:00:08 +0800 2027",
+      "text_excerpt": "祝大家新年—— ",
+      "is_retweet": false,
+      "pics_count": 1,
+      "has_video": false,
+      "reposts_count": 1,
+      "comments_count": 314,
+      "attitudes_count": 442
+    },
+    {
       "id": "5380020287571332",
       "bid": "RxzGYvLEg",
       "created_at": "Fri Dec 25 14:30:55 +0800 2026",
@@ -11880,6 +11892,6 @@
       "attitudes_count": 1534
     }
   ],
-  "last_updated": "2026-12-31 06:30:36 UTC+8 (SCF v3)",
-  "total_count": 989
+  "last_updated": "2026-12-31 16:30:19 UTC+8 (SCF v3)",
+  "total_count": 990
 }
